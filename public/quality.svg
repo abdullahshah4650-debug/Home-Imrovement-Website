@@ -1,0 +1,16 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#fff4ed"/>
+  <!-- Medal circle -->
+  <circle cx="100" cy="82" r="34" stroke="#784CA9" stroke-width="4" fill="white"/>
+  <circle cx="100" cy="82" r="26" stroke="#FF7526" stroke-width="2.5" stroke-dasharray="6 3" fill="none"/>
+  <!-- Star inside -->
+  <polygon points="100,58 106,74 124,74 110,84 116,100 100,90 84,100 90,84 76,74 94,74" fill="#FF7526" opacity="0.15" stroke="#FF7526" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Checkmark -->
+  <path d="M88 82 L96 91 L114 72" stroke="#784CA9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Ribbon left -->
+  <path d="M78 112 L66 148 L84 138 L92 152 L100 116" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Ribbon right -->
+  <path d="M122 112 L134 148 L116 138 L108 152 L100 116" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Ribbon fill hints -->
+  <path d="M78 112 L100 116 L122 112" stroke="#FF7526" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

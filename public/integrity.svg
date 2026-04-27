@@ -1,0 +1,25 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#f3eeff"/>
+  <!-- Hands holding gear -->
+  <path d="M60 140 C60 120 75 110 100 108 C125 110 140 120 140 140" stroke="#784CA9" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Left hand -->
+  <path d="M60 140 C55 135 52 128 54 122 C56 116 62 114 68 116 L80 120" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Right hand -->
+  <path d="M140 140 C145 135 148 128 146 122 C144 116 138 114 132 116 L120 120" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Gear body -->
+  <circle cx="100" cy="82" r="22" stroke="#784CA9" stroke-width="3.5" fill="white"/>
+  <circle cx="100" cy="82" r="10" stroke="#FF7526" stroke-width="3" fill="none"/>
+  <!-- Gear teeth -->
+  <rect x="97" y="55" width="6" height="10" rx="2" fill="#784CA9"/>
+  <rect x="97" y="99" width="6" height="10" rx="2" fill="#784CA9"/>
+  <rect x="73" y="79" width="10" height="6" rx="2" fill="#784CA9"/>
+  <rect x="117" y="79" width="10" height="6" rx="2" fill="#784CA9"/>
+  <rect x="79" y="62" width="6" height="10" rx="2" fill="#784CA9" transform="rotate(45 82 67)"/>
+  <rect x="115" y="62" width="6" height="10" rx="2" fill="#784CA9" transform="rotate(-45 118 67)"/>
+  <rect x="79" y="92" width="6" height="10" rx="2" fill="#784CA9" transform="rotate(-45 82 97)"/>
+  <rect x="115" y="92" width="6" height="10" rx="2" fill="#784CA9" transform="rotate(45 118 97)"/>
+  <!-- Checkmark inside gear -->
+  <path d="M91 82 L97 89 L111 75" stroke="#FF7526" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Base line -->
+  <path d="M55 148 L145 148" stroke="#FF7526" stroke-width="3" stroke-linecap="round"/>
+</svg>

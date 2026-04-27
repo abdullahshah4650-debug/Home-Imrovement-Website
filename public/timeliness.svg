@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#f3eeff"/>
+  <!-- Clock face -->
+  <circle cx="100" cy="88" r="38" stroke="#784CA9" stroke-width="4" fill="white"/>
+  <circle cx="100" cy="88" r="4" fill="#FF7526"/>
+  <!-- Clock hands -->
+  <path d="M100 88 L100 62" stroke="#784CA9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 88 L118 96" stroke="#FF7526" stroke-width="4" stroke-linecap="round"/>
+  <!-- Tick marks -->
+  <path d="M100 54 L100 58" stroke="#784CA9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M100 118 L100 122" stroke="#784CA9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M66 88 L70 88" stroke="#784CA9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M130 88 L134 88" stroke="#784CA9" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Winding knobs on top -->
+  <rect x="88" y="46" width="6" height="8" rx="3" fill="#784CA9"/>
+  <rect x="104" y="46" width="6" height="8" rx="3" fill="#784CA9"/>
+  <!-- Hand resting below clock -->
+  <path d="M62 145 C62 132 75 126 100 126 C125 126 138 132 138 145" stroke="#784CA9" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M60 148 C58 144 58 138 62 135" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M140 148 C142 144 142 138 138 135" stroke="#784CA9" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Base line -->
+  <path d="M58 150 L142 150" stroke="#FF7526" stroke-width="3" stroke-linecap="round"/>
+</svg>

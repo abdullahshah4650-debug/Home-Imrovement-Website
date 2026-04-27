@@ -1,0 +1,23 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="100" fill="#fff4ed"/>
+  <!-- Person head -->
+  <circle cx="100" cy="68" r="22" stroke="#784CA9" stroke-width="4" fill="white"/>
+  <!-- Smile face -->
+  <path d="M90 70 C92 76 108 76 110 70" stroke="#FF7526" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <circle cx="92" cy="64" r="2.5" fill="#784CA9"/>
+  <circle cx="108" cy="64" r="2.5" fill="#784CA9"/>
+  <!-- Neck / body -->
+  <path d="M88 88 C88 88 80 92 72 100 C64 108 62 120 62 130" stroke="#784CA9" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M112 88 C112 88 120 92 128 100 C136 108 138 120 138 130" stroke="#784CA9" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M88 88 L112 88" stroke="#784CA9" stroke-width="4" stroke-linecap="round"/>
+  <!-- Shirt collar -->
+  <path d="M88 88 L96 98 L100 94 L104 98 L112 88" stroke="#784CA9" stroke-width="3" stroke-linejoin="round" fill="none"/>
+  <!-- Tie -->
+  <path d="M100 98 L97 118 L100 124 L103 118 Z" fill="#FF7526" stroke="#FF7526" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Star top right (satisfaction) -->
+  <polygon points="148,42 152,54 165,54 155,62 159,74 148,66 137,74 141,62 131,54 144,54" fill="none" stroke="#FF7526" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Small stars -->
+  <polygon points="32,50 34,56 40,56 35,60 37,66 32,62 27,66 29,60 24,56 30,56" fill="none" stroke="#784CA9" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Base -->
+  <path d="M58 152 L142 152" stroke="#FF7526" stroke-width="3" stroke-linecap="round"/>
+</svg>
